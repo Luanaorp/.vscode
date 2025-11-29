@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Calculadora Roxa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="calculator-wrapper">
+        <header>
+            <h1>Mini Calculadora</h1>
+        </header>
+        
+        <section class="calculator-form">
+            <div class="input-group">
+                <label for="primeiro-numero">Número 1:</label>
+                <input type="number" id="primeiro-numero" placeholder="Digite o primeiro número">
+            </div>
+            
+            <div class="input-group">
+                <label for="segundo-numero">Número 2:</label>
+                <input type="number" id="segundo-numero" placeholder="Digite o segundo número">
+            </div>
+            
+            <div class="button-grid">
+                <button type="button" onclick="calcular('soma')" class="calc-btn">Somar</button>
+                <button type="button" onclick="calcular('subtracao')" class="calc-btn">Subtrair</button>
+                <button type="button" onclick="calcular('multiplicacao')" class="calc-btn">Multiplicar</button>
+                <button type="button" onclick="calcular('divisao')" class="calc-btn">Dividir</button>
+            </div>
+        </section>
+        
+        <section class="result-section">
+            <h2>Resultado:</h2>
+            <div id="display-resultado" class="result-display">0</div>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>

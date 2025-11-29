@@ -9,7 +9,6 @@ def gerar_numeros(qtd: int = 100, minimo: int = 0, maximo: int = 100) -> List[in
 
 def separar_pares_impares(numeros: List[int]) -> Tuple[List[int], List[int]]:
     """Retorna duas listas: (pares, impares) a partir da lista `numeros`."""
-    pares = [n for n in numeros if n % 2 == 0]
     impares = [n for n in numeros if n % 2 != 0]
     return pares, impares
 
